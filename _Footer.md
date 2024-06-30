@@ -4,7 +4,7 @@
   <h4>📫 Connect with Us</h4>
   <p>
     <a href="https://github.com/Lychan23/Ly.JS">GitHub</a> • 
-    <a href="https://twitter.com/lychan23">Twitter</a> • 
+    <a href="https://twitter.com/lychan23">Twitter</a>
   </p>
   <p>
     <a href="https://github.com/Lychan23/Ly.JS/issues">Report an Issue</a> | 
