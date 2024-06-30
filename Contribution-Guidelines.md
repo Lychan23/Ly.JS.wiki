@@ -32,8 +32,7 @@ While direct contributions to the codebase are not accepted, there are several w
 For any inquiries, suggestions, or feedback, you can reach out to Lychan23 directly:
 
 - **GitHub**: [Lychan23](https://github.com/Lychan23)
-- **Email**: github.com.emoticon014@passinbox.com (replace with the actual email address if available)
-
+- **Email**: github.com.emoticon014@passinbox.com
 ### Future Plans
 
 Lychan23 has a roadmap for Ly.JS which includes:
