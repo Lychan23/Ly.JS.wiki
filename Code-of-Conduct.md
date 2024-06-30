@@ -18,7 +18,7 @@ Welcome to Ly.JS! To maintain a respectful and collaborative environment, we hav
 
 ### Reporting Issues
 
-If you encounter any issues with Ly.JS, please report them through the [GitHub issue tracker](https://github.com/yourusername/Ly.JS/issues). Constructive feedback and bug reports are appreciated and help improve the project.
+If you encounter any issues with Ly.JS, please report them through the [GitHub issue tracker](https://github.com/Lychan23/Ly.JS/issues). Constructive feedback and bug reports are appreciated and help improve the project.
 
 ### Enforcement
 
