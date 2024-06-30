@@ -17,7 +17,7 @@ Ensure you have the following installed and set up:
 First, clone the Ly.JS repository to your local machine:
 
 ```
-git clone https://github.com/yourusername/Ly.JS.git
+git clone https://github.com/Lychan23/Ly.JS.git
 cd Ly.JS
 ```
 
