@@ -31,7 +31,7 @@ npm install
 
 ### 3. Set Up Environment Variables
 
-Create a `.env.local` file in the root directory of your project and add the necessary environment variables:
+Create a `.env` file in the root directory of your project and add the necessary environment variables:
 
 ```
 DISCORD_TOKEN=your_discord_bot_token
